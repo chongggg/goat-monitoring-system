@@ -1,0 +1,249 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 42 25% 96%;
+    --foreground: 30 15% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 30 15% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 30 15% 20%;
+
+    --primary: 142 50% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 38 45% 58%;
+    --secondary-foreground: 30 15% 20%;
+
+    --muted: 40 20% 92%;
+    --muted-foreground: 30 10% 50%;
+
+    --accent: 32 85% 55%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 142 50% 45%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 45 95% 58%;
+    --warning-foreground: 30 15% 20%;
+
+    --border: 40 15% 85%;
+    --input: 40 15% 88%;
+    --ring: 142 50% 45%;
+
+    --radius: 1rem;
+
+    --sidebar-background: 142 35% 18%;
+    --sidebar-foreground: 42 20% 95%;
+    --sidebar-primary: 142 50% 45%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 142 30% 25%;
+    --sidebar-accent-foreground: 42 20% 95%;
+    --sidebar-border: 142 25% 22%;
+    --sidebar-ring: 142 50% 45%;
+
+    /* Farm theme tokens - nature inspired */
+    --farm-green: 142 50% 45%;
+    --farm-green-light: 142 45% 60%;
+    --farm-green-dark: 142 55% 32%;
+    --earth-brown: 38 45% 58%;
+    --earth-brown-light: 38 40% 72%;
+    --earth-brown-dark: 38 50% 40%;
+    --wood-brown: 30 40% 45%;
+    --metal-gray: 200 5% 45%;
+    --sky-blue: 200 60% 65%;
+    --grass-green: 110 50% 55%;
+    --alert-red: 0 70% 55%;
+    --info-blue: 210 75% 60%;
+    
+    /* Farm-inspired gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(142, 50%, 45%) 0%, hsl(142, 55%, 32%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(0, 0%, 100%) 0%, hsl(42, 25%, 98%) 100%);
+    --gradient-hero: linear-gradient(135deg, hsl(142, 50%, 45%) 0%, hsl(110, 50%, 55%) 50%, hsl(38, 45%, 58%) 100%);
+    --gradient-wood: linear-gradient(180deg, hsl(30, 40%, 52%) 0%, hsl(30, 40%, 38%) 100%);
+    --gradient-metal: linear-gradient(180deg, hsl(200, 8%, 55%) 0%, hsl(200, 8%, 40%) 100%);
+    --gradient-earth: linear-gradient(135deg, hsl(38, 45%, 58%) 0%, hsl(38, 50%, 40%) 100%);
+    --gradient-sky: linear-gradient(180deg, hsl(200, 60%, 75%) 0%, hsl(200, 60%, 55%) 100%);
+    
+    /* Nature-inspired shadows */
+    --shadow-sm: 0 1px 2px 0 hsl(142 50% 45% / 0.08);
+    --shadow-md: 0 4px 8px -2px hsl(142 50% 45% / 0.12), 0 2px 4px -2px hsl(142 50% 45% / 0.08);
+    --shadow-lg: 0 12px 20px -4px hsl(142 50% 45% / 0.15), 0 4px 8px -4px hsl(142 50% 45% / 0.08);
+    --shadow-xl: 0 24px 32px -8px hsl(142 50% 45% / 0.18), 0 12px 16px -8px hsl(142 50% 45% / 0.1);
+    --shadow-inner: inset 0 2px 4px 0 hsl(30 40% 20% / 0.1);
+    
+    /* Smooth animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-fast: all 0.15s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-spring: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .dark {
+    --background: 142 25% 12%;
+    --foreground: 42 20% 95%;
+
+    --card: 142 20% 16%;
+    --card-foreground: 42 20% 95%;
+
+    --popover: 142 20% 16%;
+    --popover-foreground: 42 20% 95%;
+
+    --primary: 142 45% 55%;
+    --primary-foreground: 142 25% 12%;
+
+    --secondary: 38 40% 50%;
+    --secondary-foreground: 42 20% 95%;
+
+    --muted: 142 15% 22%;
+    --muted-foreground: 42 15% 65%;
+
+    --accent: 32 80% 55%;
+    --accent-foreground: 42 20% 95%;
+
+    --destructive: 0 65% 50%;
+    --destructive-foreground: 42 20% 95%;
+
+    --success: 142 45% 50%;
+    --success-foreground: 42 20% 95%;
+
+    --warning: 45 90% 55%;
+    --warning-foreground: 142 25% 12%;
+
+    --border: 142 15% 25%;
+    --input: 142 15% 25%;
+    --ring: 142 45% 55%;
+
+    --sidebar-background: 142 30% 14%;
+    --sidebar-foreground: 42 20% 90%;
+    --sidebar-primary: 142 45% 55%;
+    --sidebar-primary-foreground: 142 25% 12%;
+    --sidebar-accent: 142 25% 20%;
+    --sidebar-accent-foreground: 42 20% 90%;
+    --sidebar-border: 142 20% 18%;
+    --sidebar-ring: 142 45% 55%;
+
+    --gradient-card: linear-gradient(180deg, hsl(142, 20%, 16%) 0%, hsl(142, 18%, 20%) 100%);
+    --gradient-wood: linear-gradient(180deg, hsl(30, 35%, 35%) 0%, hsl(30, 35%, 25%) 100%);
+    --gradient-metal: linear-gradient(180deg, hsl(200, 5%, 40%) 0%, hsl(200, 5%, 28%) 100%);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+  
+  /* Farm-themed scrollbar */
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  
+  ::-webkit-scrollbar-track {
+    @apply bg-muted rounded-lg;
+  }
+  
+  ::-webkit-scrollbar-thumb {
+    @apply bg-primary/30 rounded-lg hover:bg-primary/50 transition-colors;
+  }
+
+  /* Interactive animations */
+  @keyframes pulse-glow {
+    0%, 100% {
+      opacity: 1;
+      box-shadow: 0 0 10px hsl(var(--primary) / 0.3);
+    }
+    50% {
+      opacity: 0.8;
+      box-shadow: 0 0 20px hsl(var(--primary) / 0.6);
+    }
+  }
+
+  @keyframes float {
+    0%, 100% {
+      transform: translateY(0px);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @keyframes blink-alert {
+    0%, 100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.3;
+    }
+  }
+
+  @keyframes fill-progress {
+    0% {
+      transform: scaleX(0);
+      transform-origin: left;
+    }
+    100% {
+      transform: scaleX(1);
+      transform-origin: left;
+    }
+  }
+
+  @keyframes shimmer {
+    0% {
+      background-position: -1000px 0;
+    }
+    100% {
+      background-position: 1000px 0;
+    }
+  }
+
+  .animate-pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-blink-alert {
+    animation: blink-alert 1s ease-in-out infinite;
+  }
+
+  .animate-fill {
+    animation: fill-progress 1.5s ease-out forwards;
+  }
+
+  .animate-shimmer {
+    background: linear-gradient(90deg, transparent, hsl(var(--primary) / 0.1), transparent);
+    background-size: 1000px 100%;
+    animation: shimmer 2s infinite;
+  }
+
+  /* Interactive hover effects */
+  .hover-lift {
+    @apply transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl;
+  }
+
+  .hover-glow {
+    @apply transition-all duration-300 hover:shadow-[0_0_30px_hsl(var(--primary)/0.4)];
+  }
+
+  .interactive-card {
+    @apply cursor-pointer transition-all duration-300 hover:scale-[1.02] hover:shadow-xl hover:border-primary/50;
+  }
+}
